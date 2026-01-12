@@ -1,0 +1,7 @@
+{
+  "name": "Everforest Dark",
+  "extension": "sainnhe.everforest",
+  "update.mode": "none",
+  "update.enableWindowsBackgroundUpdates": false,
+  "update.showReleaseNotes": false
+}
